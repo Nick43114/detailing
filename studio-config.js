@@ -23,7 +23,7 @@ window.STUDIO_CONFIG = {
   hero: {
     title: "Ваше авто — як із салону",
     subtitle: "Мийка, полірування, кераміка та догляд за салоном. Запис онлайн за хвилину.",
-    photo: "assets/hero.svg",
+    photo: "assets/hero.jpg",
     cta: "Записатися"
   },
 
@@ -34,10 +34,10 @@ window.STUDIO_CONFIG = {
   ],
 
   gallery: [
-    { photo: "assets/g-1.svg", caption: "Мийка преміум-класу" },
-    { photo: "assets/g-2.svg", caption: "Полірування кузова" },
-    { photo: "assets/g-3.svg", caption: "Керамічне покриття" },
-    { photo: "assets/g-4.svg", caption: "Салон після хімчистки" }
+    { photo: "assets/s-wash.jpg", caption: "Мийка преміум-класу" },
+    { photo: "assets/s-polish.jpg", caption: "Полірування кузова" },
+    { photo: "assets/s-ceramic.jpg", caption: "Керамічне покриття" },
+    { photo: "assets/s-film.jpg", caption: "Захисна плівка" }
   ],
 
   // Скільки послуг показувати на Головній (береться з початку списку нижче)
@@ -53,7 +53,7 @@ window.STUDIO_CONFIG = {
       description: "Двофазна бесконтактна мийка кузова, мийка дисків і арок, сушіння, оброблення пластику та гуми.",
       includes: ["Бесконтактна мийка", "Мийка дисків і арок", "Сушіння повітрям і мікрофіброю", "Чорніння гуми"],
       price: 600, priceFrom: false, duration: 60,
-      photo: "assets/s-wash.svg"
+      photo: "assets/s-wash.jpg"
     },
     {
       id: "interior-clean",
@@ -71,7 +71,7 @@ window.STUDIO_CONFIG = {
       description: "Одно- або дворівневе полірування залежно від стану ЛКП. Перед роботою вимірюємо товщину покриття.",
       includes: ["Вимірювання товщини ЛКП", "Деконтамінація кузова", "Полірування", "Фінішна обробка"],
       price: 5500, priceFrom: true, duration: 360,
-      photo: "assets/s-polish.svg"
+      photo: "assets/s-polish.jpg"
     },
     {
       id: "ceramic",
@@ -80,7 +80,7 @@ window.STUDIO_CONFIG = {
       description: "Нанесення керамічного покриття після підготовки кузова. Захищає від реагентів, УФ та бруду.",
       includes: ["Підготовка поверхні", "Нанесення кераміки в 2 шари", "Полімеризація", "Гарантійний талон"],
       price: 9500, priceFrom: true, duration: 480,
-      photo: "assets/s-ceramic.svg"
+      photo: "assets/s-ceramic.jpg"
     },
     {
       id: "headlights",
@@ -89,7 +89,7 @@ window.STUDIO_CONFIG = {
       description: "Шліфування та полірування оптики з нанесенням захисного лаку.",
       includes: ["Шліфування", "Полірування", "Захисний лак"],
       price: 900, priceFrom: false, duration: 90,
-      photo: "assets/s-headlight.svg"
+      photo: "assets/s-headlight.jpg"
     },
     {
       id: "film",
@@ -98,7 +98,7 @@ window.STUDIO_CONFIG = {
       description: "Оклеювання капота, бампера, фар та інших зон поліуретановою плівкою.",
       includes: ["Підбір зон", "Оклеювання", "Контроль якості"],
       price: 7000, priceFrom: true, duration: 300,
-      photo: "assets/s-film.svg"
+      photo: "assets/s-film.jpg"
     }
   ],
 

@@ -1,5 +1,5 @@
 /* Service worker: кеш оболонки застосунку, щоб він відкривався швидко й без мережі. */
-const VERSION = "v4";
+const VERSION = "v5";
 const CACHE = "detailing-" + VERSION;
 
 const SHELL = [
@@ -12,21 +12,17 @@ const SHELL = [
   "studio-config.js",
   "manifest.webmanifest",
   "assets/logo.svg",
-  "assets/hero.svg",
+  "assets/hero.jpg",
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/icon-180.png",
   "assets/icon-maskable-512.png",
-  "assets/s-wash.svg",
+  "assets/s-wash.jpg",
   "assets/s-interior.svg",
-  "assets/s-polish.svg",
-  "assets/s-ceramic.svg",
-  "assets/s-headlight.svg",
-  "assets/s-film.svg",
-  "assets/g-1.svg",
-  "assets/g-2.svg",
-  "assets/g-3.svg",
-  "assets/g-4.svg"
+  "assets/s-polish.jpg",
+  "assets/s-ceramic.jpg",
+  "assets/s-headlight.jpg",
+  "assets/s-film.jpg"
 ];
 
 self.addEventListener("install", (event) => {
