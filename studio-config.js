@@ -37,7 +37,8 @@ window.STUDIO_CONFIG = {
     { photo: "assets/s-wash.jpg", caption: "Мийка преміум-класу" },
     { photo: "assets/s-polish.jpg", caption: "Полірування кузова" },
     { photo: "assets/s-ceramic.jpg", caption: "Керамічне покриття" },
-    { photo: "assets/s-film.jpg", caption: "Захисна плівка" }
+    { photo: "assets/s-film.jpg", caption: "Захисна плівка" },
+    { photo: "assets/s-interior.jpg", caption: "Хімчистка салону" }
   ],
 
   // Скільки послуг показувати на Головній (береться з початку списку нижче)
@@ -62,7 +63,7 @@ window.STUDIO_CONFIG = {
       description: "Повне очищення салону екстракторним методом з обробкою всіх поверхонь та видаленням плям і запахів.",
       includes: ["Чистка тканини або шкіри", "Пластик і панелі", "Стеля та килимки", "Видалення запахів"],
       price: 2800, priceFrom: true, duration: 240,
-      photo: "assets/s-interior.svg"
+      photo: "assets/s-interior.jpg"
     },
     {
       id: "polish-body",

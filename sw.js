@@ -1,5 +1,5 @@
 /* Service worker: кеш оболонки застосунку, щоб він відкривався швидко й без мережі. */
-const VERSION = "v5";
+const VERSION = "v6";
 const CACHE = "detailing-" + VERSION;
 
 const SHELL = [
@@ -18,7 +18,7 @@ const SHELL = [
   "assets/icon-180.png",
   "assets/icon-maskable-512.png",
   "assets/s-wash.jpg",
-  "assets/s-interior.svg",
+  "assets/s-interior.jpg",
   "assets/s-polish.jpg",
   "assets/s-ceramic.jpg",
   "assets/s-headlight.jpg",
